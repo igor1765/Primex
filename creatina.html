@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja Fitness - Roupas</title>
+  <link rel="stylesheet" href="produtos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo">PRIME<strong>X</strong></a>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Buscar suplementos...">
+      <button><i class="fas fa-search"></i></button>
+    </div>
+
+    <div class="header-icons">
+      <a href="login.html" class="icon-link"><i class="fas fa-user"></i> <span>Login</span></a>
+      <a href="#" class="icon-link"><i class="fas fa-shopping-cart"></i> <span>0</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- FILTROS -->
+    <aside class="filters">
+      <h3>Filtros</h3>
+
+      <div class="filter-group">
+        <label for="suplemento">Suplemento</label>
+        <select id="suplemento">
+          <option value="todos">Todos</option>
+          <option value="creatina">Creatina</option>
+          <option value="pre-treino">Pré-Treino</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="preco">Preço</label>
+        <input type="number" placeholder="Min R$">
+        <input type="number" placeholder="Máx R$">
+        <button class="btn-filtrar">Aplicar</button>
+      </div>
+    </aside>
+
+    <!-- PRODUTOS -->
+    <section class="products">
+      <h2>Suplementos</h2>
+      <div class="products-grid">
+        
+        <!-- Masculino -->
+        <div class="product-card" data-genero="masculino">
+          <img src="data:image/webp;base64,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" alt="Camiseta Dry Masculina">
+          <h3>Camiseta Dry Masculina</h3>
+          <p class="price">R$ 79,90</p>
+          <button class="btn-comprar">COMPRAR</button>
+        </div>
+
+        <div class="product-card" data-genero="masculino">
+          <img src="https://mizunobr.vtexassets.com/arquivos/ids/265970-800-800?v=638718774278700000&width=800&height=800&aspect=true" alt="Shorts Treino Masculino">
+          <h3>Shorts Treino Masculino</h3>
+          <p class="price">R$ 89,90</p>
+          <button class="btn-comprar">COMPRAR</button>
+        </div>
+
+        <div class="product-card" data-genero="masculino">
+          <img src="img/regata-masc.png" alt="Regata Cavada Masculina">
+          <h3>Regata Cavada Masculina</h3>
+          <p class="price">R$ 69,90</p>
+          <button class="btn-comprar">COMPRAR</button>
+        </div>
+
+        <!-- Feminino -->
+        <div class="product-card" data-genero="feminino">
+          <img src="img/top-fem.png" alt="Top Fitness Feminino">
+          <h3>Top Fitness Feminino</h3>
+          <p class="price">R$ 59,90</p>
+          <button class="btn-comprar">COMPRAR</button>
+        </div>
+
+        <div class="product-card" data-genero="feminino">
+          <img src="img/legging-fem.png" alt="Legging Feminina">
+          <h3>Legging Feminina</h3>
+          <p class="price">R$ 99,90</p>
+          <button class="btn-comprar">COMPRAR</button>
+        </div>
+
+        <div class="product-card" data-genero="feminino">
+          <img src="img/conjunto-fem.png" alt="Conjunto Treino Feminino">
+          <h3>Conjunto Treino Feminino</h3>
+          <p class="price">R$ 129,90</p>
+          <button class="btn-comprar">COMPRAR</button>
+        </div>
+
+        <!-- Unissex -->
+        <div class="product-card" data-genero="masculino feminino">
+          <img src="img/moletom.png" alt="Moletom Unissex">
+          <h3>Moletom Unissex</h3>
+          <p class="price">R$ 149,90</p>
+          <button class="btn-comprar">COMPRAR</button>
+        </div>
+
+        <div class="product-card" data-genero="masculino feminino">
+          <img src="img/jaqueta.png" alt="Jaqueta Corta-Vento Unissex">
+          <h3>Jaqueta Corta-Vento Unissex</h3>
+          <p class="price">R$ 179,90</p>
+          <button class="btn-comprar">COMPRAR</button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Sua Loja Fitness. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="produtos.js"></script>
+</body>
+</html>

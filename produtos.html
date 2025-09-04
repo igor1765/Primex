@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIME X - Roupas & Suplementos Fitness</title>
+  <link rel="stylesheet" href="produtos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Google Fonts para um visual moderno -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-top">
+        <!-- Menu Hamburger -->
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <a href="index.html" class="logo">PRIME<strong>X</strong></a>
+        
+        <div class="header-icons">
+            <a href="login.html" class="icon-link"><i class="fas fa-user"></i> <span class="icon-text">Login</span></a>
+            <a href="carrinho.html" class="icon-link cart-link"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a>
+        </div>
+    </div>
+    <div class="header-bottom">
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li><a href="#roupas" class="nav-link active">Roupas</a></li>
+                <li><a href="#suplementos" class="nav-link">Suplementos</a></li>
+                <li><a href="#lancamentos" class="nav-link">Lançamentos</a></li>
+                <li><a href="#promocoes" class="nav-link">Promoções</a></li>
+            </ul>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Encontre seu produto ideal..." class="search-input">
+            <button class="search-button"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- FILTROS -->
+    <aside class="filters">
+      <h3><i class="fas fa-filter"></i> Filtros</h3>
+      <div class="filter-group">
+          <label for="categoria">Categoria</label>
+          <select id="categoria">
+              <option value="todos">Todas</option>
+              <option value="roupas">Roupas</option>
+              <option value="suplementos">Suplementos</option>
+          </select>
+      </div>
+      <div class="filter-group">
+          <label for="genero">Gênero</label>
+          <select id="genero">
+            <option value="todos">Todos</option>
+            <option value="masculino">Masculino</option>
+            <option value="feminino">Feminino</option>
+            <option value="unissex">Unissex</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="tamanho">Tamanho</label>
+          <select id="tamanho">
+            <option value="todos">Todos</option>
+            <option value="pp">PP</option>
+            <option value="p">P</option>
+            <option value="m">M</option>
+            <option value="g">G</option>
+            <option value="gg">GG</option>
+            <option value="xg">XG</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="marca">Marca</label>
+          <select id="marca">
+              <option value="todos">Todas</option>
+              <option value="nike">Nike</option>
+              <option value="adidas">Adidas</option>
+              <option value="growth">Growth</option>
+              <option value="integralmedica">IntegralMédica</option>
+              <option value="outra">Outra</option>
+          </select>
+      </div>
+
+        <div class="filter-group">
+          <label for="preco">Preço</label>
+          <div class="price-inputs">
+            <input type="number" id="min-price" placeholder="Min R$" min="0">
+            <input type="number" id="max-price" placeholder="Máx R$">
+          </div>
+          <button class="btn-filtrar primary-btn">Aplicar Filtros</button>
+        </div>
+        <button class="btn-clear-filters secondary-btn">Limpar Filtros</button>
+    </aside>
+
+    <!-- PRODUTOS -->
+    <section class="products">
+      <h2 id="roupas"><i class="fas fa-tshirt"></i> Roupas de Academia</h2>
+      <div class="products-grid">
+        <!-- Masculino -->
+        <div class="product-card" data-genero="masculino" data-categoria="roupas" data-tamanho="m" data-marca="nike" data-price="79.90">
+          <img src="https://via.placeholder.com/300x300/330066/FFFFFF?text=Camiseta+Dry+Masculina" alt="Camiseta Dry Masculina">
+          <h3>Camiseta Dry Masculina</h3>
+          <p class="description">Ideal para treinos intensos, com tecnologia de rápida secagem.</p>
+          <p class="price">R$ 79,90</p>
+          <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <div class="product-card" data-genero="masculino" data-categoria="roupas" data-tamanho="g" data-marca="adidas" data-price="89.90">
+          <img src="https://mizunobr.vtexassets.com/arquivos/ids/265970-800-800?v=638718774278700000&width=800&height=800&aspect=true" alt="Shorts Treino Masculino">
+          <h3>Shorts Treino Masculino</h3>
+          <p class="description">Conforto e liberdade de movimento para qualquer atividade.</p>
+          <p class="price">R$ 89,90</p>
+          <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <div class="product-card" data-genero="masculino" data-categoria="roupas" data-tamanho="p" data-marca="nike" data-price="69.90">
+          <img src="https://via.placeholder.com/300x300/4B0082/FFFFFF?text=Regata+Cavada+Masc" alt="Regata Cavada Masculina">
+          <h3>Regata Cavada Masculina</h3>
+          <p class="description">Design moderno e tecido respirável para o máximo desempenho.</p>
+          <p class="price">R$ 69,90</p>
+          <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <!-- Feminino -->
+        <div class="product-card" data-genero="feminino" data-categoria="roupas" data-tamanho="m" data-marca="adidas" data-price="59.90">
+          <img src="https://via.placeholder.com/300x300/6A0DAD/FFFFFF?text=Top+Fitness+Feminino" alt="Top Fitness Feminino">
+          <h3>Top Fitness Feminino</h3>
+          <p class="description">Sustentação e estilo para seus treinos.</p>
+          <p class="price">R$ 59,90</p>
+          <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <div class="product-card" data-genero="feminino" data-categoria="roupas" data-tamanho="p" data-marca="nike" data-price="99.90">
+          <img src="https://via.placeholder.com/300x300/8A2BE2/FFFFFF?text=Legging+Feminina" alt="Legging Feminina">
+          <h3>Legging Feminina</h3>
+          <p class="description">Compressão e conforto, ideal para alta performance.</p>
+          <p class="price">R$ 99,90</p>
+          <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <div class="product-card" data-genero="feminino" data-categoria="roupas" data-tamanho="g" data-marca="outra" data-price="129.90">
+          <img src="https://via.placeholder.com/300x300/9400D3/FFFFFF?text=Conjunto+Treino+Feminino" alt="Conjunto Treino Feminino">
+          <h3>Conjunto Treino Feminino</h3>
+          <p class="description">Perfeito para quem busca estilo e funcionalidade.</p>
+          <p class="price">R$ 129,90</p>
+          <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <!-- Unissex -->
+        <div class="product-card" data-genero="unissex" data-categoria="roupas" data-tamanho="m" data-marca="adidas" data-price="149.90">
+          <img src="https://via.placeholder.com/300x300/7B68EE/FFFFFF?text=Moletom+Unissex" alt="Moletom Unissex">
+          <h3>Moletom Unissex</h3>
+          <p class="description">Conforto e aquecimento para o dia a dia e pós-treino.</p>
+          <p class="price">R$ 149,90</p>
+          <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <div class="product-card" data-genero="unissex" data-categoria="roupas" data-tamanho="g" data-marca="nike" data-price="179.90">
+          <img src="https://via.placeholder.com/300x300/483D8B/FFFFFF?text=Jaqueta+Corta-Vento+Unissex" alt="Jaqueta Corta-Vento Unissex">
+          <h3>Jaqueta Corta-Vento Unissex</h3>
+          <p class="description">Proteção contra vento e garoa leve, ideal para atividades ao ar livre.</p>
+          <p class="price">R$ 179,90</p>
+          <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <h2 id="suplementos" class="section-title"><i class="fas fa-dumbbell"></i> Suplementos para Performance</h2>
+      <div class="products-grid">
+          <!-- Suplementos de exemplo -->
+          <div class="product-card" data-genero="unissex" data-categoria="suplementos" data-marca="growth" data-price="189.90">
+              <img src="https://via.placeholder.com/300x300/330066/FFFFFF?text=Whey+Protein+Growth" alt="Whey Protein Concentrado">
+              <h3>Whey Protein Concentrado</h3>
+              <p class="description">Ideal para recuperação muscular e aumento de massa magra.</p>
+              <p class="price">R$ 189,90</p>
+              <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+          </div>
+          <div class="product-card" data-genero="unissex" data-categoria="suplementos" data-marca="integralmedica" data-price="89.90">
+              <img src="https://via.placeholder.com/300x300/4B0082/FFFFFF?text=Creatina+Integral" alt="Creatina Monohidratada">
+              <h3>Creatina Monohidratada</h3>
+              <p class="description">Aumenta força, potência e explosão nos treinos.</p>
+              <p class="price">R$ 89,90</p>
+              <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+          </div>
+          <div class="product-card" data-genero="unissex" data-categoria="suplementos" data-marca="growth" data-price="79.90">
+              <img src="https://via.placeholder.com/300x300/6A0DAD/FFFFFF?text=BCAA+Growth" alt="BCAA em Pó">
+              <h3>BCAA em Pó</h3>
+              <p class="description">Auxilia na recuperação muscular e previne o catabolismo.</p>
+              <p class="price">R$ 79,90</p>
+              <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+          </div>
+          <div class="product-card" data-genero="unissex" data-categoria="suplementos" data-marca="outra" data-price="64.90">
+              <img src="https://via.placeholder.com/300x300/8A2BE2/FFFFFF?text=Pré-Treino+Energetico" alt="Pré-Treino Energético">
+              <h3>Pré-Treino Energético</h3>
+              <p class="description">Mais foco e energia para otimizar seu desempenho.</p>
+              <p class="price">R$ 64,90</p>
+              <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+          </div>
+      </div>
+
+      <section id="lancamentos" class="highlight-section">
+        <h2><i class="fas fa-star"></i> Lançamentos</h2>
+        <div class="products-grid">
+            <!-- Mais produtos aqui, talvez com um badge de "Novo!" -->
+            <div class="product-card new-product" data-genero="feminino" data-categoria="roupas" data-tamanho="m" data-marca="nike" data-price="119.90">
+                <span class="badge new">Novo!</span>
+                <img src="https://via.placeholder.com/300x300/4B0082/FFFFFF?text=Top+Crossover+Novo" alt="Top Crossover">
+                <h3>Top Crossover Fitness</h3>
+                <p class="description">Design inovador com suporte extra.</p>
+                <p class="price">R$ 119,90</p>
+                <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="product-card new-product" data-genero="unissex" data-categoria="suplementos" data-marca="growth" data-price="210.00">
+                <span class="badge new">Novo!</span>
+                <img src="https://via.placeholder.com/300x300/330066/FFFFFF?text=Vegan+Protein+Growth" alt="Vegan Protein">
+                <h3>Vegan Protein Premium</h3>
+                <p class="description">Proteína vegetal de alta qualidade, sabor chocolate.</p>
+                <p class="price">R$ 210,00</p>
+                <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+      </section>
+
+      <section id="promocoes" class="highlight-section">
+        <h2><i class="fas fa-tags"></i> Promoções Imperdíveis</h2>
+        <div class="products-grid">
+            <!-- Produtos em promoção -->
+            <div class="product-card promo-product" data-genero="masculino" data-categoria="roupas" data-tamanho="g" data-marca="adidas" data-price="69.90">
+                <span class="badge sale">20% OFF</span>
+                <img src="https://via.placeholder.com/300x300/7B68EE/FFFFFF?text=Camiseta+Basica+Promo" alt="Camiseta Básica Esportiva">
+                <h3>Camiseta Básica Esportiva</h3>
+                <p class="description">Conforto essencial para o dia a dia ou treinos leves.</p>
+                <p class="original-price">R$ 89,90</p>
+                <p class="price promo-price">R$ 69,90</p>
+                <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="product-card promo-product" data-genero="unissex" data-categoria="suplementos" data-marca="integralmedica" data-price="105.00">
+                <span class="badge sale">15% OFF</span>
+                <img src="https://via.placeholder.com/300x300/9400D3/FFFFFF?text=BCAA+Caps+Promo" alt="BCAA em Cápsulas">
+                <h3>BCAA em Cápsulas (120 caps)</h3>
+                <p class="description">Praticidade para sua suplementação diária.</p>
+                <p class="original-price">R$ 125,00</p>
+                <p class="price promo-price">R$ 105,00</p>
+                <button class="btn-comprar">COMPRAR <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container">
+        <div class="footer-section">
+            <h4>Institucional</h4>
+            <ul>
+                <li><a href="#">Sobre Nós</a></li>
+                <li><a href="#">Política de Privacidade</a></li>
+                <li><a href="#">Termos de Uso</a></li>
+                <li><a href="#">Trocas e Devoluções</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Atendimento</h4>
+            <ul>
+                <li><a href="#">Fale Conosco</a></li>
+                <li><a href="#">Perguntas Frequentes</a></li>
+                <li><a href="#">Meus Pedidos</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Redes Sociais</h4>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-section newsletter">
+            <h4>Receba Novidades</h4>
+            <p>Assine nossa newsletter e fique por dentro das promoções!</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Seu e-mail aqui">
+                <button class="primary-btn">ASSINAR</button>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 PRIME<strong>X</strong>. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="produtos.js"></script>
+</body>
+</html>

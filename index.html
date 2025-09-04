@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja prime</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Ícones para redes sociais e outros elementos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <a href="/" class="logo">
+                <h1>Prime x</h1>
+            </a>
+            <nav class="main-nav">
+                <button class="hamburger-menu" aria-label="Abrir Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul class="nav-list">
+                    <li><a href="#destaques">Destaques</a></li>
+                    <li><a href="#categorias">Categorias</a></li>
+                    <li><a href="produtos.html">Todos os Produtos</a></li>
+                    <li><a href="roupas.html">Roupas</a></li>
+                    <li><a href="creatina.html">Suplementos</a></li>
+
+                    <li><a href="carrinho.html" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Carrinho</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Carrossel Full-Width -->
+    <section class="carousel-container">
+        <div class="carousel-slide">
+            <div class="carousel-item">
+                <img src="https://via.placeholder.com/1920x600/3A0050/FFFFFF?text=Nova+Cole%C3%A7%C3%A3o+Roupas+Fitness" alt="Nova Coleção Roupas Fitness">
+                <div class="carousel-caption">
+                    <h2>Nova Coleção Fitness!</h2>
+                    <p>Estilo e performance para seus treinos.</p>
+                    <a href="produtos.html" class="btn btn-primary">Compre Agora <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://via.placeholder.com/1920x600/1A1A1A/FFFFFF?text=Suplementos+Premium+em+Oferta" alt="Suplementos Premium em Oferta">
+                <div class="carousel-caption">
+                    <h2>Suplementação de Alta Qualidade</h2>
+                    <p>Potencialize seus resultados com nossas ofertas.</p>
+                    <a href="produtos.html" class="btn btn-secondary">Ver Suplementos <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://via.placeholder.com/1920x600/500070/FFFFFF?text=Acess%C3%B3rios+Essenciais" alt="Acessórios Essenciais">
+                <div class="carousel-caption">
+                    <h2>Acessórios que Você Precisa</h2>
+                    <p>Do básico ao avançado, temos tudo para você.</p>
+                    <a href="produtos.html" class="btn btn-primary">Descobrir <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-nav prev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-nav next" aria-label="Próximo"><i class="fas fa-chevron-right"></i></button>
+        <div class="carousel-dots"></div>
+    </section>
+
+    <main>
+        <section id="destaques" class="featured-products section-padding bg-dark-gradient">
+            <div class="container">
+                <h2>Produtos em Destaque</h2>
+                <div class="products-grid">
+                    <!-- Produto 1 -->
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300/6A0DAD/FFFFFF?text=Legging+Power" alt="Legging Power">
+                        <h3>Legging Power Fit</h3>
+                        <p class="price">R$ 129,90</p>
+                        <a href="produtos.html#legging-power" class="btn btn-primary btn-small">Saiba Mais <i class="fas fa-info-circle"></i></a>
+                        <button class="btn btn-add-cart"><i class="fas fa-cart-plus"></i> Comprar</button>
+                    </div>
+                    <!-- Produto 2 -->
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300/1A1A1A/FFFFFF?text=Whey+Protein+Premium" alt="Whey Protein Premium">
+                        <h3>Whey Protein 900g</h3>
+                        <p class="price">R$ 189,90</p>
+                        <a href="produtos.html#whey-protein" class="btn btn-primary btn-small">Saiba Mais <i class="fas fa-info-circle"></i></a>
+                        <button class="btn btn-add-cart"><i class="fas fa-cart-plus"></i> Comprar</button>
+                    </div>
+                    <!-- Produto 3 -->
+                    <div class="product-card">
+                        <img src="data:image/jpeg;base64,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" alt="Camiseta DryFit">
+                        <h3>Camiseta Dry-Fit</h3>
+                        <p class="price">R$ 79,90</p>
+                        <a href="produtos.html#camiseta-dryfit" class="btn btn-primary btn-small">Saiba Mais <i class="fas fa-info-circle"></i></a>
+                        <button class="btn btn-add-cart"><i class="fas fa-cart-plus"></i> Comprar</button>
+                    </div>
+                    <!-- Produto 4 -->
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300/3A0050/FFFFFF?text=Creatina+Importada" alt="Creatina Importada">
+                        <h3>Creatina Pura 300g</h3>
+                        <p class="price">R$ 99,90</p>
+                        <a href="produtos.html#creatina-pura" class="btn btn-primary btn-small">Saiba Mais <i class="fas fa-info-circle"></i></a>
+                        <button class="btn btn-add-cart"><i class="fas fa-cart-plus"></i> Comprar</button>
+                    </div>
+                </div>
+                <div class="text-center" style="margin-top: 50px;">
+                    <a href="produtos.html" class="btn btn-primary btn-large">Ver Todos os Produtos <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="categorias" class="categories-section section-padding">
+            <div class="container">
+                <h2>Compre por Categoria</h2>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <img src="https://via.placeholder.com/400x300/3A0050/FFFFFF?text=Roupas+Masculinas" alt="Roupas Masculinas">
+                        <h3>Masculino</h3>
+                        <p>Performance e estilo para Ele.</p>
+                        <a href="produtos.html#masculino" class="btn btn-small">Ver Roupas <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://via.placeholder.com/400x300/1A1A1A/FFFFFF?text=Roupas+Femininas" alt="Roupas Femininas">
+                        <h3>Feminino</h3>
+                        <p>Design e conforto para Ela.</p>
+                        <a href="produtos.html#feminino" class="btn btn-small">Ver Roupas <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://via.placeholder.com/400x300/500070/FFFFFF?text=Suplementos+Prote%C3%ADna" alt="Suplementos Proteína">
+                        <h3>Proteínas</h3>
+                        <p>Construa e recupere músculos.</p>
+                        <a href="produtos.html#proteinas" class="btn btn-small">Ver Suplementos <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                     <div class="category-card">
+                        <img src="https://via.placeholder.com/400x300/2A0040/FFFFFF?text=Suplementos+Vitaminas" alt="Suplementos Vitaminas">
+                        <h3>Vitaminas e Minerais</h3>
+                        <p>Mantenha seu corpo em equilíbrio.</p>
+                        <a href="produtos.html#vitaminas" class="btn btn-small">Ver Suplementos <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de CTA simples -->
+        <section class="cta-section section-padding bg-dark-alt text-center">
+            <div class="container">
+                <h2>Pronto para Levar Seu Treino ao Próximo Nível?</h2>
+                <p>Descubra a coleção completa e encontre tudo o que você precisa na PowerFit Store.</p>
+                <a href="produtos.html" class="btn btn-primary btn-large">Explorar Loja Agora! <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Prime x</h3>
+                    <p>Sua paixão pelo fitness, nossa dedicação em oferecer o melhor.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h3>Atendimento</h3>
+                    <ul>
+                        <li><a href="#">Minha Conta</a></li>
+                        <li><a href="#">Meus Pedidos</a></li>
+                        <li><a href="#">Fale Conosco</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h3>Informações</h3>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                        <li><a href="#">Trocas e Devoluções</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 PowerFit Store. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

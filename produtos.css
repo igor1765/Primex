@@ -1,0 +1,396 @@
+/* Variáveis para cores */
+:root {
+  --bg-primary: #121212; /* Preto muito escuro */
+  --bg-secondary: #1a1a1a; /* Preto ligeiramente menos escuro */
+  --text-color: #e0e0e0; /* Cinza claro para textos */
+  --text-light: #f5f5f5; /* Quase branco */
+  --accent-purple-dark: #6A0DAD; /* Roxo escuro */
+  --accent-purple-light: #8A2BE2; /* Roxo mais vibrante */
+  --button-primary: var(--accent-purple-light);
+  --button-primary-hover: #9400D3; /* Roxo ainda mais escuro no hover */
+  --button-secondary: #333333; /* Cinza escuro para botões secundários */
+  --button-secondary-hover: #555555;
+  --border-color: #333333;
+  --card-bg: #1f1f1f; /* Fundo do card ligeiramente mais claro que o bg-secondary */
+  --highlight-color: #FFD700; /* Amarelo dourado para destaques ou promoções */
+  --shadow-dark: rgba(0, 0, 0, 0.4);
+  --shadow-light: rgba(0, 0, 0, 0.2);
+}
+
+/* Reset Básico e Fontes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-color);
+  line-height: 1.6;
+  overflow-x: hidden; /* Evita scroll horizontal indesejado */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+a {
+  color: var(--accent-purple-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--highlight-color);
+}
+
+/* Títulos */
+h1, h2, h3, h4 {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--text-light);
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 2.2rem;
+  border-bottom: 2px solid var(--accent-purple-dark);
+  padding-bottom: 10px;
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h3 {
+  font-size: 1.6rem;
+}
+
+/* Botões */
+.btn-comprar, .primary-btn, .secondary-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.primary-btn, .btn-comprar {
+  background-color: var(--button-primary);
+  color: var(--text-light);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.primary-btn:hover, .btn-comprar:hover {
+  background-color: var(--button-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.btn-comprar i {
+  margin-left: 8px;
+}
+
+.secondary-btn {
+  background-color: var(--button-secondary);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+.secondary-btn:hover {
+  background-color: var(--button-secondary-hover);
+  color: var(--text-light);
+  transform: translateY(-2px);
+}
+
+/* Header */
+.main-header {
+  background-color: var(--bg-secondary);
+  box-shadow: 0 4px 15px var(--shadow-dark);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.header-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Para responsividade */
+  gap: 15px;
+}
+
+.logo {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  color: var(--text-light);
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.logo strong {
+  color: var(--accent-purple-light);
+  font-weight: 700;
+}
+
+.search-bar {
+  display: flex;
+  flex-grow: 1;
+  max-width: 400px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--card-bg); /* Cor de fundo para a search bar */
+  border: 1px solid var(--border-color);
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  background-color: transparent;
+  color: var(--text-light);
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.search-input::placeholder {
+  color: #888;
+}
+
+.search-button {
+  background-color: var(--accent-purple-dark);
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  color: var(--text-light);
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: var(--accent-purple-light);
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+}
+
+.icon-link {
+  display: flex;
+  align-items: center;
+  color: var(--text-light);
+  margin-left: 25px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.icon-link:hover {
+  color: var(--accent-purple-light);
+}
+
+.icon-link i {
+  margin-right: 8px;
+  font-size: 1.3rem;
+}
+
+.cart-link {
+  position: relative;
+}
+
+.cart-count {
+  background-color: var(--highlight-color);
+  color: var(--bg-primary);
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 6px;
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  line-height: 1;
+}
+
+/* Navegação Principal */
+.main-nav .nav-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav .nav-link {
+  color: var(--text-color);
+  padding: 8px 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.main-nav .nav-link:hover,
+.main-nav .nav-link.active {
+  color: var(--text-light);
+  background-color: var(--accent-purple-dark);
+}
+
+/* Menu Hamburger (Apenas para mobile) */
+.menu-toggle {
+  display: none; /* Esconde em desktop */
+  flex-direction: column;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.bar {
+  height: 3px;
+  width: 25px;
+  background-color: var(--text-light);
+  margin: 4px 0;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+/* Layout Principal */
+.container {
+  display: flex;
+  padding: 40px 20px;
+  gap: 30px;
+  align-items: flex-start; /* Alinha filtros ao topo */
+}
+
+/* FILTROS */
+.filters {
+  width: 280px;
+  min-width: 250px;
+  background-color: var(--card-bg);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px var(--shadow-dark);
+  position: sticky; /* Mantém os filtros visíveis ao rolar */
+  top: 100px; /* Ajuste para não colidir com o header */
+  transition: all 0.3s ease;
+}
+
+.filters h3 {
+  color: var(--accent-purple-light);
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filters h3 i {
+  color: var(--highlight-color);
+}
+
+.filter-group {
+  margin-bottom: 25px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.filter-group select,
+.filter-group input[type="number"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--bg-primary);
+  color: var(--text-color);
+  font-size: 0.9rem;
+  appearance: none; /* Remove estilo padrão do select */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  transition: border-color 0.3s ease;
+}
+
+.filter-group select:focus,
+.filter-group input[type="number"]:focus {
+  border-color: var(--accent-purple-light);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(138, 43, 226, 0.2);
+}
+
+.price-inputs {
+  display: flex;
+  gap: 10px;
+}
+
+.price-inputs input {
+  flex: 1;
+}
+
+.filters .primary-btn {
+  margin-top: 15px;
+  width: 100%;
+}
+.filters .secondary-btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* PRODUTOS */
+.products {
+  flex: 1;
+}
+
+.products .section-title {
+  color: var(--text-light);
+  margin-top: 40px;
+  margin-bottom: 25px;
+  font-size: 2.2rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid var(--accent-purple-dark);
+  padding-bottom: 10px;
+}
+
+.products .section-title i {
+  color: var(--highlight-color);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background-color: var(--card-bg);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 6px 20px var(--shadow-dark);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+
