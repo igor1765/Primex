@@ -183,13 +183,31 @@ a:hover {
   transition: width 0.3s ease;
 }
 
-.main-nav .nav-list a:hover::after {
-  width: 100%;
+/* Desktop: menu visível sempre */
+.main-nav .nav-list {
+  display: flex; /* links sempre visíveis */
+  gap: 30px;
+  align-items: center;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .main-nav .nav-list {
+      flex-direction: column; /* empilha links no mobile */
+      gap: 15px;
+      width: 100%;
+      background: var(--dark-bg);
+      padding: 20px 0;
+      position: relative; /* não precisa mais absolute */
+  }
+
+  .hamburger-menu {
+      display: block; /* botão visível */
+  }
 }
 
 /* Menu Hamburger */
 .hamburger-menu {
-  display: none;
   background: none;
   border: none;
   cursor: pointer;
