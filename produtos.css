@@ -1,23 +1,29 @@
-/* Variáveis para cores */
+/* =========================
+   VARIÁVEIS CSS
+========================= */
 :root {
-  --bg-primary: #121212; /* Preto muito escuro */
-  --bg-secondary: #1a1a1a; /* Preto ligeiramente menos escuro */
-  --text-color: #e0e0e0; /* Cinza claro para textos */
-  --text-light: #f5f5f5; /* Quase branco */
-  --accent-purple-dark: #6A0DAD; /* Roxo escuro */
-  --accent-purple-light: #8A2BE2; /* Roxo mais vibrante */
+  --bg-primary: #121212;
+  --bg-secondary: #1a1a1a;
+  --text-color: #e0e0e0;
+  --text-light: #f5f5f5;
+  --accent-purple-dark: #6A0DAD;
+  --accent-purple-light: #8A2BE2;
   --button-primary: var(--accent-purple-light);
-  --button-primary-hover: #9400D3; /* Roxo ainda mais escuro no hover */
-  --button-secondary: #333333; /* Cinza escuro para botões secundários */
+  --button-primary-hover: #9400D3;
+  --button-secondary: #333333;
   --button-secondary-hover: #555555;
   --border-color: #333333;
-  --card-bg: #1f1f1f; /* Fundo do card ligeiramente mais claro que o bg-secondary */
-  --highlight-color: #FFD700; /* Amarelo dourado para destaques ou promoções */
-  --shadow-dark: rgba(0, 0, 0, 0.4);
-  --shadow-light: rgba(0, 0, 0, 0.2);
+  --card-bg: #1f1f1f;
+  --highlight-color: #FFD700;
+  --shadow-dark: rgba(0,0,0,0.4);
+  --shadow-light: rgba(0,0,0,0.2);
+  --font-body: 'Poppins', sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
 }
 
-/* Reset Básico e Fontes */
+/* =========================
+   RESET E BASE
+========================= */
 * {
   margin: 0;
   padding: 0;
@@ -25,11 +31,11 @@
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-body);
   background-color: var(--bg-primary);
   color: var(--text-color);
   line-height: 1.6;
-  overflow-x: hidden; /* Evita scroll horizontal indesejado */
+  overflow-x: hidden;
 }
 
 .container {
@@ -48,9 +54,8 @@ a:hover {
   color: var(--highlight-color);
 }
 
-/* Títulos */
 h1, h2, h3, h4 {
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-heading);
   color: var(--text-light);
   margin-bottom: 15px;
 }
@@ -69,7 +74,6 @@ h3 {
   font-size: 1.6rem;
 }
 
-/* Botões */
 .btn-comprar, .primary-btn, .secondary-btn {
   display: inline-block;
   padding: 12px 25px;
@@ -85,13 +89,13 @@ h3 {
 .primary-btn, .btn-comprar {
   background-color: var(--button-primary);
   color: var(--text-light);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 10px var(--shadow-dark);
 }
 
 .primary-btn:hover, .btn-comprar:hover {
   background-color: var(--button-primary-hover);
   transform: translateY(-2px);
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 6px 15px var(--shadow-dark);
 }
 
 .btn-comprar i {
@@ -110,7 +114,9 @@ h3 {
   transform: translateY(-2px);
 }
 
-/* Header */
+/* =========================
+   HEADER
+========================= */
 .main-header {
   background-color: var(--bg-secondary);
   box-shadow: 0 4px 15px var(--shadow-dark);
@@ -131,12 +137,12 @@ h3 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap; /* Para responsividade */
+  flex-wrap: wrap;
   gap: 15px;
 }
 
 .logo {
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-heading);
   font-size: 2rem;
   color: var(--text-light);
   font-weight: 700;
@@ -146,7 +152,6 @@ h3 {
 
 .logo strong {
   color: var(--accent-purple-light);
-  font-weight: 700;
 }
 
 .search-bar {
@@ -155,7 +160,7 @@ h3 {
   max-width: 400px;
   border-radius: 8px;
   overflow: hidden;
-  background-color: var(--card-bg); /* Cor de fundo para a search bar */
+  background-color: var(--card-bg);
   border: 1px solid var(--border-color);
 }
 
@@ -227,7 +232,9 @@ h3 {
   line-height: 1;
 }
 
-/* Navegação Principal */
+/* =========================
+   NAVEGAÇÃO
+========================= */
 .main-nav .nav-list {
   display: flex;
   list-style: none;
@@ -249,9 +256,11 @@ h3 {
   background-color: var(--accent-purple-dark);
 }
 
-/* Menu Hamburger (Apenas para mobile) */
+/* =========================
+   MENU HAMBURGER MOBILE
+========================= */
 .menu-toggle {
-  display: none; /* Esconde em desktop */
+  display: none;
   flex-direction: column;
   cursor: pointer;
   padding: 10px;
@@ -266,15 +275,19 @@ h3 {
   border-radius: 2px;
 }
 
-/* Layout Principal */
+/* =========================
+   LAYOUT PRINCIPAL
+========================= */
 .container {
   display: flex;
-  padding: 40px 20px;
   gap: 30px;
-  align-items: flex-start; /* Alinha filtros ao topo */
+  align-items: flex-start;
+  padding: 40px 20px;
 }
 
-/* FILTROS */
+/* =========================
+   FILTROS
+========================= */
 .filters {
   width: 280px;
   min-width: 250px;
@@ -282,8 +295,8 @@ h3 {
   padding: 25px;
   border-radius: 12px;
   box-shadow: 0 4px 15px var(--shadow-dark);
-  position: sticky; /* Mantém os filtros visíveis ao rolar */
-  top: 100px; /* Ajuste para não colidir com o header */
+  position: sticky;
+  top: 100px;
   transition: all 0.3s ease;
 }
 
@@ -321,9 +334,7 @@ h3 {
   background-color: var(--bg-primary);
   color: var(--text-color);
   font-size: 0.9rem;
-  appearance: none; /* Remove estilo padrão do select */
-  -webkit-appearance: none;
-  -moz-appearance: none;
+  appearance: none;
   transition: border-color 0.3s ease;
 }
 
@@ -331,7 +342,7 @@ h3 {
 .filter-group input[type="number"]:focus {
   border-color: var(--accent-purple-light);
   outline: none;
-  box-shadow: 0 0 0 3px rgba(138, 43, 226, 0.2);
+  box-shadow: 0 0 0 3px rgba(138,43,226,0.2);
 }
 
 .price-inputs {
@@ -343,16 +354,12 @@ h3 {
   flex: 1;
 }
 
-.filters .primary-btn {
-  margin-top: 15px;
-  width: 100%;
-}
+.filters .primary-btn,
 .filters .secondary-btn {
   width: 100%;
   margin-top: 10px;
 }
 
-/* PRODUTOS */
 .products {
   flex: 1;
 }
@@ -393,4 +400,88 @@ h3 {
   overflow: hidden;
 }
 
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
 
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 1024px) {
+  .container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .filters {
+    width: 100%;
+    position: relative;
+    top: 0;
+    margin-bottom: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Menu Hamburger */
+  .menu-toggle {
+    display: flex;
+  }
+
+  .main-nav .nav-list {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    background-color: var(--bg-secondary);
+    padding: 20px;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .main-nav .nav-list.active {
+    display: flex;
+  }
+
+  /* Produtos */
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+
+  /* Títulos */
+  h2, .products .section-title {
+    font-size: 1.8rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  /* Botões */
+  .btn-comprar, .primary-btn, .secondary-btn {
+    font-size: 0.8rem;
+    padding: 10px 18px;
+  }
+
+  /* Search Bar */
+  .search-bar {
+    max-width: 100%;
+    margin-top: 10px;
+  }
+
+  /* Header flex wrap */
+  .header-bottom {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
